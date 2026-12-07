@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JABAA Restaurant - Good Food, Happy Moments">
+  <title>JABAA Restaurant | Good Food • Happy Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <span data-i18n="topbar">Fresh food • Warm hospitality • Happy moments</span>
+    <a href="https://wa.me/251991534863" target="_blank" rel="noopener" data-i18n="whatsapp-top">WhatsApp Us</a>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <img src="images/jabaa-logo.png" alt="JABAA Restaurant logo">
+      <span>JABAA</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="nav" aria-label="Main navigation">
+      <div class="language-switcher" aria-label="Language selector">
+        <button class="language-btn active" data-lang="en" aria-pressed="true">EN</button>
+        <button class="language-btn" data-lang="om" aria-pressed="false">AF</button>
+        <button class="language-btn" data-lang="am" aria-pressed="false">አማ</button>
+      </div>
+      <a href="#home" data-i18n="nav-home">Home</a>
+      <a href="#menu" data-i18n="nav-menu">Menu</a>
+      <a href="#about" data-i18n="nav-about">About</a>
+      <a href="#gallery" data-i18n="nav-gallery">Gallery</a>
+      <a href="#contact" data-i18n="nav-contact">Contact</a>
+      <a class="nav-cta" href="tel:0991534863" data-i18n="call-us">Call Us</a>
+      <a class="nav-whatsapp" href="https://wa.me/251991534863" target="_blank" rel="noopener" data-i18n="whatsapp">WhatsApp</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="welcome">WELCOME TO JABAA RESTAURANT</p>
+        <h1><span data-i18n="hero-title-1">Good Food.</span><br><span data-i18n="hero-title-2">Happy Moments.</span></h1>
+        <p class="hero-text" data-i18n="hero-text">Enjoy delicious food, warm hospitality, and memorable moments at JABAA Restaurant.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu" data-i18n="explore">Explore Our Menu</a>
+          <a class="button button-outline" href="#contact" data-i18n="find-us">Find Us</a>
+        </div>
+        <div class="hero-meta">
+          <span data-i18n="location-meta">📍 Fincha Awash Building, 2nd Floor</span>
+          <span data-i18n="hours-meta">🕐 6:00 AM – 12:00 PM</span>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <div class="logo-ring">
+          <img src="images/jabaa-logo.png" alt="JABAA Restaurant">
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="menu-eyebrow">OUR MENU</p>
+        <h2 data-i18n="menu-title">Made to satisfy.</h2>
+        <p data-i18n="menu-intro">Sample menu for the first website prototype. Actual dishes and prices will be confirmed with JABAA Restaurant.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-icon">🍳</div>
+          <h3 data-i18n="breakfast">Breakfast</h3>
+          <ul>
+            <li><span data-i18n="chechebsa">Chechebsa</span><strong>150 ETB</strong></li>
+            <li><span data-i18n="firfir">Firfir</span><strong>140 ETB</strong></li>
+            <li><span data-i18n="egg-bread">Egg & Bread Special</span><strong>130 ETB</strong></li>
+            <li><span data-i18n="special-breakfast">JABAA Special Breakfast</span><strong>180 ETB</strong></li>
+          </ul>
+        </article>
+
+        <article class="menu-card featured">
+          <div class="menu-icon">🍗</div>
+          <h3 data-i18n="main-dishes">Main Dishes</h3>
+          <ul>
+            <li><span data-i18n="doro">Doro Wot</span><strong>280 ETB</strong></li>
+            <li><span data-i18n="tibs">Tibs</span><strong>300 ETB</strong></li>
+            <li><span data-i18n="kitfo">Kitfo</span><strong>320 ETB</strong></li>
+            <li><span data-i18n="special-tibs">Special JABAA Tibs</span><strong>350 ETB</strong></li>
+          </ul>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-icon">☕</div>
+          <h3 data-i18n="drinks">Drinks</h3>
+          <ul>
+            <li><span data-i18n="coffee">Ethiopian Coffee</span><strong>80 ETB</strong></li>
+            <li><span data-i18n="macchiato">Macchiato</span><strong>100 ETB</strong></li>
+            <li><span data-i18n="tea">Tea</span><strong>60 ETB</strong></li>
+            <li><span data-i18n="juice">Fresh Juice</span><strong>120 ETB</strong></li>
+          </ul>
+        </article>
+      </div>
+      <div class="menu-actions">
+        <a class="button button-primary" href="https://wa.me/251991534863?text=Hello%20JABAA%20Restaurant%2C%20I%20would%20like%20to%20ask%20about%20the%20menu." target="_blank" rel="noopener" data-i18n="order-whatsapp">Ask About Menu on WhatsApp</a>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-image">
+        <img src="images/jabaa-logo.png" alt="JABAA Restaurant emblem">
+      </div>
+      <div class="about-content">
+        <p class="eyebrow" data-i18n="about-eyebrow">ABOUT JABAA</p>
+        <h2 data-i18n="about-title">A place for good food and happy moments.</h2>
+        <p data-i18n="about-text">JABAA Restaurant brings together great food and a welcoming atmosphere. Whether you're starting your day with breakfast or meeting friends for a meal, our goal is to make every visit memorable.</p>
+        <div class="info-row">
+          <div><strong data-i18n="location-label">Location</strong><span>Fincha Awash Building, 2nd Floor</span></div>
+          <div><strong data-i18n="phone-label">Phone</strong><span>0991 534 863</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="experience-eyebrow">JABAA EXPERIENCE</p>
+        <h2 data-i18n="gallery-title">Good food deserves a beautiful setting.</h2>
+        <p data-i18n="gallery-text">Restaurant photos will be added here after the client provides approved images.</p>
+      </div>
+      <div class="gallery-grid"><images/ethio_food class="png jpg"></ethio_food></div
+         < div class="gallery-placeholder" data-i18n="food-photo"><img src="images/ethio_food.png" alt="Ethiopian Food"></div>
+        <div class="gallery-placeholder tall" data-i18n="interior"><img src="images/building.png" alt="Jabaa Restaurant Interior"></div>
+        <div class="gallery-placeholder" data-i18n="coffee-drinks"><img src="images/coffe.png" alt="Ethiopian Coffee"></div>
+        <div class="gallery-placeholder" data-i18n="happy-moments"><img src="images/moments.png" alt="Happy Moments"></div>
+      </div>
+    </section>
+
+    <section class="location-section section" id="location">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="location-eyebrow">FIND JABAA</p>
+        <h2 data-i18n="location-title">Easy to find. Easy to enjoy.</h2>
+        <p data-i18n="location-text">Visit us at Fincha Awash Building, 2nd Floor.</p>
+      </div>
+      <div class="location-card">
+        <div class="map-placeholder">
+          <span>📍</span>
+          <strong data-i18n="map-title">Fincha Awash Building</strong>
+          <small data-i18n="map-subtitle">2nd Floor</small>
+        </div>
+        <div class="location-details">
+          <p><strong data-i18n="location-label-2">Address</strong><br>Fincha Awash Building, 2nd Floor</p>
+          <p><strong data-i18n="phone-label-2">Phone</strong><br>0991 534 863</p>
+          <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&query=Fincha%20Awash%20Building" target="_blank" rel="noopener" data-i18n="open-map">Open in Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div>
+        <p class="eyebrow" data-i18n="visit-eyebrow">VISIT JABAA</p>
+        <h2 data-i18n="contact-title">Come hungry.<br>Leave happy.</h2>
+        <p data-i18n="contact-text">We'd love to welcome you.</p>
+      </div>
+      <div class="contact-card">
+        <p><strong data-i18n="address-label">📍 Address</strong><br>Fincha Awash Building, 2nd Floor</p>
+        <p><strong data-i18n="phone-contact">📞 Phone</strong><br><a href="tel:0991534863">0991 534 863</a></p>
+        <p><strong data-i18n="hours-label">🕐 Opening Hours</strong><br>6:00 AM – 12:00 PM</p>
+        <a class="button button-primary" href="tel:0991534863" data-i18n="call-jabaa">Call JABAA</a>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-whatsapp" href="https://wa.me/251991534863" target="_blank" rel="noopener" aria-label="WhatsApp JABAA">WA</a>
+
+  <footer class="footer">
+    <img src="images/jabaa-logo.png" alt="JABAA Restaurant logo">
+    <p data-i18n="footer-text">JABAA Restaurant — Good Food • Happy Moments</p>
+    <small data-i18n="footer-note">Prototype website • Menu and business details to be confirmed with the client</small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
